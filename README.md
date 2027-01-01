@@ -20,6 +20,5 @@ Segments a specific object from one reference image, with no training. It reache
 
 | Project | What it does | Built with |
 |---|---|---|
-| [**MMLab Report**](https://kaitoeight.github.io/projects.html#mmlab-report) | Tracks publications and monthly reports for the 12 members of MMLab, UIT, from forwarded emails | React, TypeScript, FastAPI, SQLite, Docker |
 | [**Forket**](https://github.com/KaitoEight/Forket) | Food check-in app for Android and [web](https://forket.expo.app), used by about 20 friends | React Native, Expo, Supabase, PostgreSQL |
 | [**NYC taxi trip duration**](https://github.com/KaitoEight/nyc-taxi-eta) | Predicts trip time at pickup from 524 million records, with a mean error of 3.06 minutes | Python, XGBoost, scikit-learn |
